@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| **Name** | _your full name_ |
-| **Nickname** | _your nickname_ |
-| **Student ID** | _6xxxxxxxx_ |
+| **Name** | Charunee Chailert |
+| **Nickname** | Diana |
+| **Student ID** | 692115008 |
 | **Section** | 701 |
 
 ## How to run
@@ -27,7 +27,8 @@ _Add a screenshot of your page with the weather line: save it as `screenshot.png
 ## What I learned today
 
 _Write 2–3 sentences in your own words: why does `fetch` need `await` twice? What does your page show while it waits, and when it fails?_
-
+Because even if the server returns a 404 or 500 status code, `fetch` does not automatically treat this as an error.
 ## AI-use statement
 
 _Did you use an AI tool in this lab? If yes, which one and for what. If no, write "No AI tools used."_
+Yes, I did it for explain codes and summarise the lesson before the class.
